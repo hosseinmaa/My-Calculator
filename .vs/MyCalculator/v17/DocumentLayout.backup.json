@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C# TESTS\\MyCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E63B94D1-6831-40E1-986D-292FDA9E6C76}|MyCalculator\\MyCalculator.csproj|c:\\c# tests\\mycalculator\\mycalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E63B94D1-6831-40E1-986D-292FDA9E6C76}|MyCalculator\\MyCalculator.csproj|solutionrelative:mycalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E63B94D1-6831-40E1-986D-292FDA9E6C76}|MyCalculator\\MyCalculator.csproj|C:\\C# TESTS\\MyCalculator\\mycalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E63B94D1-6831-40E1-986D-292FDA9E6C76}|MyCalculator\\MyCalculator.csproj|solutionrelative:mycalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\C# TESTS\\MyCalculator\\MyCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "MyCalculator\\Form1.cs",
+              "ToolTip": "C:\\C# TESTS\\MyCalculator\\MyCalculator\\Form1.cs",
+              "RelativeToolTip": "MyCalculator\\Form1.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAH8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:40:27.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\C# TESTS\\MyCalculator\\MyCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "MyCalculator\\Form1.cs",
+              "ToolTip": "C:\\C# TESTS\\MyCalculator\\MyCalculator\\Form1.cs [Design]",
+              "RelativeToolTip": "MyCalculator\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:40:16.078Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
